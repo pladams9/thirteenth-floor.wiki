@@ -1,12 +1,12 @@
 Check:
--	https://learnopengl.com/Introduction
--	https://www.libsdl.org/
--	https://www.eclipse.org/eclipseide/
--	https://hiltmon.com/blog/2013/07/03/a-simple-c-plus-plus-project-structure/
+- https://learnopengl.com/Introduction
+- https://www.libsdl.org/
+- https://www.eclipse.org/eclipseide/
+- https://hiltmon.com/blog/2013/07/03/a-simple-c-plus-plus-project-structure/
 Engine
--	Language = C++ w/SDL & OpenGL
--	Overall
-o	Main loop
+- Language = C++ w/SDL & OpenGL
+- Overall
+  - Main loop
 -	Graphics Rendering
 o	Window Management
 o	Rendering Pipeline
