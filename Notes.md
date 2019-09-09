@@ -7,41 +7,41 @@ Engine
 - Language = C++ w/SDL & OpenGL
 - Overall
   - Main loop
--	Graphics Rendering
-o	Window Management
-o	Rendering Pipeline
-o	Basic 3D Display
-o	Camera object
-o	Lighting
-o	Shadows
-o	Voxel System
-	Octree
-	Frustrum culling
-	Face culling
--	Physics
-o	Basic collision (possible actions are walking/jumping)
-o	Basic pushing out of the way
--	Music/Sound system
--	UI
-o	Menus
-o	HUD
--	Resource Management
-o	Save/Load levels, world states, etc.
+- Graphics Rendering
+  - Window Management
+  - Rendering Pipeline
+  - Basic 3D Display
+  - Camera object
+  - Lighting
+  - Shadows
+  - Voxel System
+    - Octree
+    - Frustrum culling
+    - Face culling
+- Physics
+  - Basic collision (possible actions are walking/jumping)
+  - Basic pushing out of the way
+- Music/Sound system
+- UI
+  - Menus
+  - HUD
+- Resource Management
+  - Save/Load levels, world states, etc.
 Game Mechanics
--	Player movement
--	NPCs
-o	Spawn
-o	Generation
-	Name
-	Looks
-	Likes/Dislikes/Desires/etc.
-o	State Machine AI
-o	Random Walk
-o	Pathfinding
+- Player movement
+- NPCs
+  - Spawn
+  - Generation
+    - Name
+    - Looks
+    - Likes/Dislikes/Desires/etc.
+  - State Machine AI
+  - Random Walk
+  - Pathfinding
 Resources
--	Procedural Generation
-o	World
-o	Music
-o	Shaders
--	People
--	Objects
+- Procedural Generation
+  - World
+  - Music
+  - Shaders
+- People
+- Objects
