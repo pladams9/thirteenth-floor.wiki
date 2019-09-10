@@ -7,3 +7,6 @@
   - Music is similarly affected by emotions close to the player.
     - Need to define additional musical dimensions. Frustration might add more staccato, sadness more minor key, anger more volume, anxiety increase tempo, happiness more major key, etc.
   - Also have facial expressions - but these might be less than accurate/precise
+
+Movement
+- Same movement options as a player, but AI controlled to attempt those movements in the direction of their pathfinding.
